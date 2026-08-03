@@ -1,0 +1,26 @@
+{
+  "team_id": "vhubhz8li07tmgq8",
+  "team_name": "San Francisco Firebells",
+  "season_id": "c9sgab9f9yx00z75",
+  "logo_url": "",
+  "sport_id": "",
+  "conference": "",
+  "division": "",
+  "region": "",
+  "color": "",
+  "rpi_id": "",
+  "rpi_value": "",
+  "wins": 0,
+  "losses": 0,
+  "ties": 0,
+  "record": "",
+  "conference_record": "",
+  "streak": "",
+  "presto_data": {
+    "teamId": "vhubhz8li07tmgq8",
+    "sportId": "",
+    "seasonId": "c9sgab9f9yx00z75",
+    "teamName": "San Francisco Firebells"
+  },
+  "updated_at": "2026-08-03T00:17:10.738976Z"
+}

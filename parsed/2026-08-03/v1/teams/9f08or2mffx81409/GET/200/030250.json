@@ -1,0 +1,26 @@
+{
+  "team_id": "9f08or2mffx81409",
+  "team_name": "Boston Hunters",
+  "season_id": "c9sgab9f9yx00z75",
+  "logo_url": "",
+  "sport_id": "",
+  "conference": "",
+  "division": "",
+  "region": "",
+  "color": "",
+  "rpi_id": "",
+  "rpi_value": "",
+  "wins": 0,
+  "losses": 0,
+  "ties": 0,
+  "record": "",
+  "conference_record": "",
+  "streak": "",
+  "presto_data": {
+    "teamId": "9f08or2mffx81409",
+    "sportId": "",
+    "seasonId": "c9sgab9f9yx00z75",
+    "teamName": "Boston Hunters"
+  },
+  "updated_at": "2026-08-03T03:02:26.960835Z"
+}

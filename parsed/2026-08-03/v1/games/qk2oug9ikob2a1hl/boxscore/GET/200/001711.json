@@ -1,0 +1,1594 @@
+{
+  "boxscore": {
+    "game_id": "qk2oug9ikob2a1hl",
+    "provider": "presto",
+    "game_status": "In Progress - Top of 2nd",
+    "source_updated_at": "2026-08-03T00:16:37Z",
+    "fetched_at": "2026-08-03T00:16:39.570318898Z",
+    "status": {
+      "complete": false,
+      "inning": 2,
+      "half": "top",
+      "batting_team_id": "vhubhz8li07tmgq8",
+      "outs": 2,
+      "balls": 3,
+      "strikes": 2,
+      "batter_name": "Jill Albayati",
+      "pitcher_name": "Raine Padgham",
+      "first_base": "Amanda Gianelloni",
+      "second_base": "Jua Park",
+      "third_base": "",
+      "bases_occupied": [
+        1,
+        2
+      ],
+      "bases_loaded": false,
+      "away_runs": 3,
+      "home_runs": 0
+    },
+    "teams": [
+      {
+        "side": "away",
+        "id": "vhubhz8li07tmgq8",
+        "code": "WPBL004",
+        "name": "San Francisco Firebells",
+        "record": "0-0",
+        "line": [
+          {
+            "inning": 1,
+            "runs": 1
+          },
+          {
+            "inning": 2,
+            "runs": 2
+          }
+        ],
+        "totals": {
+          "runs": 3,
+          "hits": 5,
+          "errors": 0,
+          "left_on_base": 1,
+          "batting": {
+            "ab": "10",
+            "bb": "1",
+            "cs": "0",
+            "double": "2",
+            "fly": "1",
+            "gdp": "0",
+            "ground": "3",
+            "h": "5",
+            "hbp": "0",
+            "hitdp": "0",
+            "hittp": "0",
+            "hr": "0",
+            "ibb": "0",
+            "kl": "0",
+            "picked": "0",
+            "r": "3",
+            "rbi": "3",
+            "sb": "0",
+            "sf": "0",
+            "sh": "0",
+            "so": "1",
+            "triple": "0"
+          },
+          "pitching": {
+            "ab": "3",
+            "bb": "0",
+            "bf": "3",
+            "bk": "0",
+            "double": "0",
+            "er": "0",
+            "fly": "1",
+            "gdp": "0",
+            "ground": "2",
+            "h": "0",
+            "hbp": "0",
+            "hr": "0",
+            "ibb": "0",
+            "ip": "1.0",
+            "kl": "0",
+            "picked": "0",
+            "pitches": "15",
+            "r": "0",
+            "sfa": "0",
+            "sha": "0",
+            "sho": "1",
+            "so": "0",
+            "strikes": "9",
+            "triple": "0",
+            "wp": "0"
+          },
+          "fielding": {
+            "a": "2",
+            "ci": "0",
+            "e": "0",
+            "pb": "0",
+            "po": "3"
+          }
+        },
+        "players": [
+          {
+            "id": "v3d0akr1chosb9hc",
+            "name": "Amanda Gianelloni",
+            "short_name": "Amanda Gianelloni",
+            "uniform": "5",
+            "position": "2b",
+            "spot": "1",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "2",
+              "h": "1",
+              "obp": ".500",
+              "ops": "1.000",
+              "r": "0",
+              "rbi": "1",
+              "slg": ".500",
+              "so": "1"
+            },
+            "fielding": {
+              "a": "2",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "5htcb87cbshse09e",
+            "name": "Kelsie Whitmore",
+            "short_name": "Kelsie Whitmore",
+            "uniform": "3",
+            "position": "p",
+            "spot": "2",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "2",
+              "fly": "1",
+              "ground": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "pitching": {
+              "ab": "3",
+              "appear": "1",
+              "bb": "0",
+              "bf": "3",
+              "cg": "1",
+              "er": "0",
+              "fly": "1",
+              "ground": "2",
+              "gs": "1",
+              "h": "0",
+              "ip": "1.0",
+              "pitches": "15",
+              "r": "0",
+              "sho": "1",
+              "so": "0",
+              "strikes": "9",
+              "whip": ".00"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "bpyqct4a85lh306g",
+            "name": "Jill Albayati",
+            "short_name": "Jill Albayati",
+            "uniform": "18",
+            "position": "lf",
+            "spot": "3",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "double": "1",
+              "h": "1",
+              "obp": "1.000",
+              "ops": "3.000",
+              "r": "1",
+              "rbi": "0",
+              "slg": "2.000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "1"
+            }
+          },
+          {
+            "id": "19hks0fi4jxlzunj",
+            "name": "Andreanne Leblanc",
+            "short_name": "Andreanne Leblanc",
+            "uniform": "16",
+            "position": "1b",
+            "spot": "4",
+            "bats": "B",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "h": "1",
+              "obp": "1.000",
+              "ops": "2.000",
+              "r": "0",
+              "rbi": "1",
+              "slg": "1.000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "2"
+            }
+          },
+          {
+            "id": "n6zoj50tv6fuahf7",
+            "name": "Alexia Jorge",
+            "short_name": "Alexia Jorge",
+            "uniform": "26",
+            "position": "c",
+            "spot": "5",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "ground": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "psexfbwrg9daflgp",
+            "name": "Ela Day-Bedard",
+            "short_name": "Ela Day-Bedard",
+            "uniform": "25",
+            "position": "cf",
+            "spot": "6",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "bb": "1",
+              "h": "0",
+              "obp": "1.000",
+              "ops": "1.000",
+              "r": "1",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "k89g6dvpn3fh4hoc",
+            "name": "Skylar Kaplan",
+            "short_name": "Skylar Kaplan",
+            "uniform": "21",
+            "position": "rf",
+            "spot": "7",
+            "bats": "L",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "double": "1",
+              "h": "1",
+              "obp": "1.000",
+              "ops": "3.000",
+              "r": "1",
+              "rbi": "0",
+              "slg": "2.000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "nkyvasxbczf0o2br",
+            "name": "Joely Leguizamon",
+            "short_name": "Joely Leguizamon",
+            "uniform": "13",
+            "position": "ss",
+            "spot": "8",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "ground": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "5uue0zu3y0p9focn",
+            "name": "Jua Park",
+            "short_name": "Jua Park",
+            "uniform": "7",
+            "position": "3b",
+            "spot": "9",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "h": "1",
+              "obp": "1.000",
+              "ops": "2.000",
+              "r": "0",
+              "rbi": "1",
+              "slg": "1.000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "",
+            "name": "Jordan Eyster",
+            "short_name": "Jordan Eyster",
+            "uniform": "11",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Ayaka Yamamoto",
+            "short_name": "Ayaka Yamamoto",
+            "uniform": "6",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Rosi del Castillo",
+            "short_name": "Rosi del Castillo",
+            "uniform": "57",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Liz Gilder",
+            "short_name": "Liz Gilder",
+            "uniform": "10",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "L"
+          },
+          {
+            "id": "",
+            "name": "Hinano Beppu",
+            "short_name": "Hinano Beppu",
+            "uniform": "8",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Niki Eckert",
+            "short_name": "Niki Eckert",
+            "uniform": "22",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "L"
+          },
+          {
+            "id": "",
+            "name": "Samantha Gutierrez",
+            "short_name": "Samantha Gutierrez",
+            "uniform": "33",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          }
+        ],
+        "starters": [
+          {
+            "name": "Amanda Gianelloni",
+            "uniform": "5",
+            "position": "2b",
+            "spot": "1"
+          },
+          {
+            "name": "Kelsie Whitmore",
+            "uniform": "3",
+            "position": "p",
+            "spot": "2"
+          },
+          {
+            "name": "Jill Albayati",
+            "uniform": "18",
+            "position": "lf",
+            "spot": "3"
+          },
+          {
+            "name": "Andreanne Leblanc",
+            "uniform": "16",
+            "position": "1b",
+            "spot": "4"
+          },
+          {
+            "name": "Alexia Jorge",
+            "uniform": "26",
+            "position": "c",
+            "spot": "5"
+          },
+          {
+            "name": "Ela Day-Bedard",
+            "uniform": "25",
+            "position": "cf",
+            "spot": "6"
+          },
+          {
+            "name": "Skylar Kaplan",
+            "uniform": "21",
+            "position": "rf",
+            "spot": "7"
+          },
+          {
+            "name": "Joely Leguizamon",
+            "uniform": "13",
+            "position": "ss",
+            "spot": "8"
+          },
+          {
+            "name": "Jua Park",
+            "uniform": "7",
+            "position": "3b",
+            "spot": "9"
+          }
+        ]
+      },
+      {
+        "side": "home",
+        "id": "9f08or2mffx81409",
+        "code": "WPBL001",
+        "name": "Boston Hunters",
+        "record": "0-0",
+        "line": [
+          {
+            "inning": 1,
+            "runs": 0
+          },
+          {
+            "inning": 2,
+            "runs": 0
+          }
+        ],
+        "totals": {
+          "runs": 0,
+          "hits": 0,
+          "errors": 0,
+          "left_on_base": 0,
+          "batting": {
+            "ab": "3",
+            "bb": "0",
+            "cs": "0",
+            "double": "0",
+            "fly": "1",
+            "gdp": "0",
+            "ground": "2",
+            "h": "0",
+            "hbp": "0",
+            "hitdp": "0",
+            "hittp": "0",
+            "hr": "0",
+            "ibb": "0",
+            "kl": "0",
+            "picked": "0",
+            "r": "0",
+            "rbi": "0",
+            "sb": "0",
+            "sf": "0",
+            "sh": "0",
+            "so": "0",
+            "triple": "0"
+          },
+          "pitching": {
+            "ab": "10",
+            "bb": "1",
+            "bf": "11",
+            "bk": "0",
+            "double": "2",
+            "er": "3",
+            "fly": "1",
+            "gdp": "0",
+            "ground": "3",
+            "h": "5",
+            "hbp": "0",
+            "hr": "0",
+            "ibb": "0",
+            "ip": "1.2",
+            "kl": "0",
+            "picked": "0",
+            "pitches": "34",
+            "r": "3",
+            "sfa": "0",
+            "sha": "0",
+            "so": "1",
+            "strikes": "21",
+            "triple": "0",
+            "wp": "0"
+          },
+          "fielding": {
+            "a": "3",
+            "ci": "0",
+            "e": "0",
+            "pb": "0",
+            "po": "5"
+          }
+        },
+        "players": [
+          {
+            "id": "6yezcikkcsqlcbk4",
+            "name": "Kate Blunt",
+            "short_name": "Kate Blunt",
+            "uniform": "4",
+            "position": "2b",
+            "spot": "1",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "ground": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "wi0ky369nd4npn8g",
+            "name": "Edith De Leija",
+            "short_name": "Edith De Leija",
+            "uniform": "25",
+            "position": "ss",
+            "spot": "2",
+            "bats": "R",
+            "throws": "L",
+            "hitting": {
+              "ab": "1",
+              "ground": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "0bmjr7fj9cu71yvt",
+            "name": "Raine Padgham",
+            "short_name": "Raine Padgham",
+            "uniform": "3",
+            "position": "p",
+            "spot": "3",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "1",
+              "fly": "1",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "pitching": {
+              "ab": "10",
+              "appear": "1",
+              "bb": "1",
+              "bf": "11",
+              "cg": "1",
+              "double": "2",
+              "er": "3",
+              "fly": "1",
+              "ground": "3",
+              "gs": "1",
+              "h": "5",
+              "ip": "1.2",
+              "pitches": "34",
+              "r": "3",
+              "so": "1",
+              "strikes": "21",
+              "whip": "5.00"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "l9q4hd6kqau03qow",
+            "name": "Hyeonah Kim",
+            "short_name": "Hyeonah Kim",
+            "uniform": "7",
+            "position": "rf",
+            "spot": "4",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "ceq498y9px8462u1",
+            "name": "Ticara Geldenhuis",
+            "short_name": "Ticara Geldenhuis",
+            "uniform": "13",
+            "position": "lf",
+            "spot": "5",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "1d8hclall8bo0ux0",
+            "name": "Alli Schroder",
+            "short_name": "Alli Schroder",
+            "uniform": "16",
+            "position": "1b",
+            "spot": "6",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "3"
+            }
+          },
+          {
+            "id": "devdfkrvkpfm95i5",
+            "name": "Denver Bryant",
+            "short_name": "Denver Bryant",
+            "uniform": "2",
+            "position": "3b",
+            "spot": "7",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "3",
+              "e": "0",
+              "po": "0"
+            }
+          },
+          {
+            "id": "ivkfx1lpe1vhbuq0",
+            "name": "Beth Greenwood",
+            "short_name": "Beth Greenwood",
+            "uniform": "17",
+            "position": "c",
+            "spot": "8",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "1"
+            }
+          },
+          {
+            "id": "893g5axrjgz1ve0t",
+            "name": "Gabriella Haas",
+            "short_name": "Gabriella Haas",
+            "uniform": "6",
+            "position": "cf",
+            "spot": "9",
+            "bats": "R",
+            "throws": "R",
+            "hitting": {
+              "ab": "0",
+              "h": "0",
+              "obp": ".000",
+              "ops": ".000",
+              "r": "0",
+              "rbi": "0",
+              "slg": ".000"
+            },
+            "fielding": {
+              "a": "0",
+              "e": "0",
+              "po": "1"
+            }
+          },
+          {
+            "id": "",
+            "name": "Lexi Hastings",
+            "short_name": "Lexi Hastings",
+            "uniform": "14",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "L"
+          },
+          {
+            "id": "",
+            "name": "Ma\ufffd\ufffdka Dumais",
+            "short_name": "Ma\ufffd\ufffdka Dumais",
+            "uniform": "18",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Maria Jose Valenzuela",
+            "short_name": "Maria Jose Valenzuela",
+            "uniform": "30",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Sabrina Robinson",
+            "short_name": "Sabrina Robinson",
+            "uniform": "22",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Suzuka Yamamoto",
+            "short_name": "Suzuka Yamamoto",
+            "uniform": "5",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Gigi Schiano",
+            "short_name": "Gigi Schiano",
+            "uniform": "31",
+            "position": "",
+            "spot": "0",
+            "bats": "R",
+            "throws": "R"
+          },
+          {
+            "id": "",
+            "name": "Molly Paddison",
+            "short_name": "Molly Paddison",
+            "uniform": "55",
+            "position": "",
+            "spot": "0",
+            "bats": "L",
+            "throws": "L"
+          }
+        ],
+        "starters": [
+          {
+            "name": "Kate Blunt",
+            "uniform": "4",
+            "position": "2b",
+            "spot": "1"
+          },
+          {
+            "name": "Edith De Leija",
+            "uniform": "25",
+            "position": "ss",
+            "spot": "2"
+          },
+          {
+            "name": "Raine Padgham",
+            "uniform": "3",
+            "position": "p",
+            "spot": "3"
+          },
+          {
+            "name": "Hyeonah Kim",
+            "uniform": "7",
+            "position": "rf",
+            "spot": "4"
+          },
+          {
+            "name": "Ticara Geldenhuis",
+            "uniform": "13",
+            "position": "lf",
+            "spot": "5"
+          },
+          {
+            "name": "Alli Schroder",
+            "uniform": "16",
+            "position": "1b",
+            "spot": "6"
+          },
+          {
+            "name": "Denver Bryant",
+            "uniform": "2",
+            "position": "3b",
+            "spot": "7"
+          },
+          {
+            "name": "Beth Greenwood",
+            "uniform": "17",
+            "position": "c",
+            "spot": "8"
+          },
+          {
+            "name": "Gabriella Haas",
+            "uniform": "6",
+            "position": "cf",
+            "spot": "9"
+          }
+        ]
+      }
+    ],
+    "plays": [
+      {
+        "inning": 1,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 1,
+        "batter_name": "Amanda Gianelloni",
+        "pitcher_name": "Raine Padgham",
+        "outs": 0,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Amanda Gianelloni struck out swinging (1-2 KFBS).",
+        "event_type": "strikeout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "KFBS",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "F",
+            "type": "foul",
+            "description": "Foul"
+          },
+          {
+            "sequence": 3,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 4,
+            "code": "S",
+            "type": "swinging_strike",
+            "description": "Swinging strike"
+          }
+        ],
+        "fouls": 1,
+        "balls": 1,
+        "strikes": 3
+      },
+      {
+        "inning": 1,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 2,
+        "batter_name": "Kelsie Whitmore",
+        "pitcher_name": "Raine Padgham",
+        "outs": 1,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Kelsie Whitmore grounded out to 3b (0-0).",
+        "event_type": "groundout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "P",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 0,
+        "strikes": 0
+      },
+      {
+        "inning": 1,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 3,
+        "batter_name": "Jill Albayati",
+        "pitcher_name": "Raine Padgham",
+        "outs": 2,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Jill Albayati doubled to right center (1-0 B).",
+        "event_type": "double",
+        "is_hit": true,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "BP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 2,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 1,
+        "strikes": 0
+      },
+      {
+        "inning": 1,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 4,
+        "batter_name": "Andreanne Leblanc",
+        "pitcher_name": "Raine Padgham",
+        "outs": 2,
+        "first_base": "",
+        "second_base": "Jill Albayati",
+        "third_base": "",
+        "bases_occupied": [
+          2
+        ],
+        "bases_loaded": false,
+        "narrative": "Andreanne Leblanc singled to right center, RBI (2-1 BBF); Jill Albayati scored.",
+        "event_type": "single",
+        "is_hit": true,
+        "is_scoring_play": true,
+        "runs_scored": 1,
+        "pitch_sequence": "BBFP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "F",
+            "type": "foul",
+            "description": "Foul"
+          },
+          {
+            "sequence": 4,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 1,
+        "balls": 2,
+        "strikes": 1
+      },
+      {
+        "inning": 1,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 5,
+        "batter_name": "Alexia Jorge",
+        "pitcher_name": "Raine Padgham",
+        "outs": 2,
+        "first_base": "Andreanne Leblanc",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [
+          1
+        ],
+        "bases_loaded": false,
+        "narrative": "Alexia Jorge grounded out to 3b (1-1 KB).",
+        "event_type": "groundout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "KBP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 1,
+        "strikes": 1
+      },
+      {
+        "inning": 1,
+        "half": "bottom",
+        "team_id": "9f08or2mffx81409",
+        "sequence": 6,
+        "batter_name": "Kate Blunt",
+        "pitcher_name": "Kelsie Whitmore",
+        "outs": 0,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Kate Blunt grounded out to 2b (2-2 KFBB).",
+        "event_type": "groundout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "KFBBP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "F",
+            "type": "foul",
+            "description": "Foul"
+          },
+          {
+            "sequence": 3,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 4,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 5,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 1,
+        "balls": 2,
+        "strikes": 2
+      },
+      {
+        "inning": 1,
+        "half": "bottom",
+        "team_id": "9f08or2mffx81409",
+        "sequence": 7,
+        "batter_name": "Edith De Leija",
+        "pitcher_name": "Kelsie Whitmore",
+        "outs": 1,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Edith De Leija grounded out to 2b (2-2 FBKB).",
+        "event_type": "groundout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "FBKBP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "F",
+            "type": "foul",
+            "description": "Foul"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 4,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 5,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 1,
+        "balls": 2,
+        "strikes": 2
+      },
+      {
+        "inning": 1,
+        "half": "bottom",
+        "team_id": "9f08or2mffx81409",
+        "sequence": 8,
+        "batter_name": "Raine Padgham",
+        "pitcher_name": "Kelsie Whitmore",
+        "outs": 2,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Raine Padgham flied out to lf (2-2 KBKB).",
+        "event_type": "flyout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "KBKBP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 4,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 5,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 2,
+        "strikes": 2
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 9,
+        "batter_name": "Ela Day-Bedard",
+        "pitcher_name": "Raine Padgham",
+        "outs": 0,
+        "first_base": "",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [],
+        "bases_loaded": false,
+        "narrative": "Ela Day-Bedard walked (3-1 BBBKB).",
+        "event_type": "walk",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "BBBKB",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 4,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 5,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          }
+        ],
+        "fouls": 0,
+        "balls": 4,
+        "strikes": 1
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 10,
+        "batter_name": "Skylar Kaplan",
+        "pitcher_name": "Raine Padgham",
+        "outs": 0,
+        "first_base": "Ela Day-Bedard",
+        "second_base": "",
+        "third_base": "",
+        "bases_occupied": [
+          1
+        ],
+        "bases_loaded": false,
+        "narrative": "Skylar Kaplan doubled to right field (0-0); Ela Day-Bedard advanced to third.",
+        "event_type": "double",
+        "is_hit": true,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "P",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 0,
+        "strikes": 0
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 11,
+        "batter_name": "Joely Leguizamon",
+        "pitcher_name": "Raine Padgham",
+        "outs": 0,
+        "first_base": "",
+        "second_base": "Skylar Kaplan",
+        "third_base": "Ela Day-Bedard",
+        "bases_occupied": [
+          2,
+          3
+        ],
+        "bases_loaded": false,
+        "narrative": "Joely Leguizamon grounded out to 3b (2-2 BBKF).",
+        "event_type": "groundout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "BBKFP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 4,
+            "code": "F",
+            "type": "foul",
+            "description": "Foul"
+          },
+          {
+            "sequence": 5,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 1,
+        "balls": 2,
+        "strikes": 2
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 12,
+        "batter_name": "Jua Park",
+        "pitcher_name": "Raine Padgham",
+        "outs": 1,
+        "first_base": "",
+        "second_base": "Skylar Kaplan",
+        "third_base": "Ela Day-Bedard",
+        "bases_occupied": [
+          2,
+          3
+        ],
+        "bases_loaded": false,
+        "narrative": "Jua Park singled to left field, RBI (0-2 KK); Skylar Kaplan advanced to third; Ela Day-Bedard scored.",
+        "event_type": "single",
+        "is_hit": true,
+        "is_scoring_play": true,
+        "runs_scored": 1,
+        "pitch_sequence": "KKP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 3,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 0,
+        "strikes": 2
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 13,
+        "batter_name": "Amanda Gianelloni",
+        "pitcher_name": "Raine Padgham",
+        "outs": 1,
+        "first_base": "Jua Park",
+        "second_base": "",
+        "third_base": "Skylar Kaplan",
+        "bases_occupied": [
+          1,
+          3
+        ],
+        "bases_loaded": false,
+        "narrative": "Amanda Gianelloni singled to left field, RBI (0-0); Jua Park advanced to second; Skylar Kaplan scored.",
+        "event_type": "single",
+        "is_hit": true,
+        "is_scoring_play": true,
+        "runs_scored": 1,
+        "pitch_sequence": "P",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 0,
+        "strikes": 0
+      },
+      {
+        "inning": 2,
+        "half": "top",
+        "team_id": "vhubhz8li07tmgq8",
+        "sequence": 14,
+        "batter_name": "Kelsie Whitmore",
+        "pitcher_name": "Raine Padgham",
+        "outs": 1,
+        "first_base": "Amanda Gianelloni",
+        "second_base": "Jua Park",
+        "third_base": "",
+        "bases_occupied": [
+          1,
+          2
+        ],
+        "bases_loaded": false,
+        "narrative": "Kelsie Whitmore flied out to cf (2-2 KBBS).",
+        "event_type": "flyout",
+        "is_hit": false,
+        "is_scoring_play": false,
+        "runs_scored": 0,
+        "pitch_sequence": "KBBSP",
+        "pitch_events": [
+          {
+            "sequence": 1,
+            "code": "K",
+            "type": "unknown",
+            "description": "Unknown pitch code"
+          },
+          {
+            "sequence": 2,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 3,
+            "code": "B",
+            "type": "ball",
+            "description": "Ball"
+          },
+          {
+            "sequence": 4,
+            "code": "S",
+            "type": "swinging_strike",
+            "description": "Swinging strike"
+          },
+          {
+            "sequence": 5,
+            "code": "P",
+            "type": "pitchout",
+            "description": "Pitchout"
+          }
+        ],
+        "fouls": 0,
+        "balls": 2,
+        "strikes": 2
+      }
+    ]
+  }
+}
