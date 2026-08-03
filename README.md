@@ -4,8 +4,8 @@ This repository contains a recording of all API requests made from [https://stat
 
 # File Structure
 
-`/raw` -- Raw HAR files to be processed
-`/parsed/<YY-MM-DD>/<WPBL PATH>/<REQUEST METHOD>/<RESPONSE STATUS>/<HHMMSS>.json` -- One response file per parsed entry, sorted by date, path, request method, status code, and HHMMSS timestamp.
+* `/raw` -- Raw HAR files to be processed
+* `/parsed/<YY-MM-DD>/<WPBL PATH>/<REQUEST METHOD>/<RESPONSE STATUS>/<HHMMSS>.json` -- One response file per parsed entry, sorted by date, path, request method, status code, and HHMMSS timestamp.
 
 # Usage
 
