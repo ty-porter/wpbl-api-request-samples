@@ -2,6 +2,11 @@
 
 This repository contains a recording of all API requests made from [https://stats.womensprobaseballleague.com](https://stats.womensprobaseballleague.com/games/qk2oug9ikob2a1hl) for the [San Francisco Fireballs versus Boston Hunters](https://stats.womensprobaseballleague.com/games/qk2oug9ikob2a1hl) game that took place on August 2, 2026.
 
+# File Structure
+
+`/raw` -- Raw HAR files to be processed
+`/parsed/<YY-MM-DD>/<WPBL PATH>/<REQUEST METHOD>/<RESPONSE STATUS>/<HHMMSS>.json` -- One response file per parsed entry, sorted by date, path, request method, status code, and HHMMSS timestamp.
+
 # Usage
 
 Drop a HAR (HTTP Archive) file collected from the browser, then run:
